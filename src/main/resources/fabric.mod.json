@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lyriclive",
+  "version": "${version}",
+  "name": "LyricLive",
+  "description": "Paroles synchronisees (LRCLIB) affichees en HUD. Detection YouTube / Spotify Web via un userscript.",
+  "authors": ["toi"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lyriclive.LyricLiveClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3-",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
