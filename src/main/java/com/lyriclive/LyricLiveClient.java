@@ -26,7 +26,7 @@ public class LyricLiveClient implements ClientModInitializer {
 		KeyMapping.Category category = KeyMapping.Category.register(
 				Identifier.fromNamespaceAndPath(MOD_ID, "main"));
 		openMenu = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.lyriclive.menu", InputConstants.Type.KEYSYM, InputConstants.KEY_L, category));
+				"key.lyriclive.menu", InputConstants.KEY_L, category));
 
 		ClientTickEvents.END_CLIENT_TICK.register(mc -> {
 			while (openMenu.consumeClick()) {
